@@ -424,3 +424,8 @@ a.pub-thumb:hover { box-shadow: 0 8px 20px rgba(31,61,51,.15); transform: transl
 @media (max-width: 540px) {
   .quotes { grid-template-columns: 1fr; }
 }
+/* Five-item forums strip and approach steps */
+@media (min-width: 900px) {
+  .strip-grid.strip-grid-5 { grid-template-columns: repeat(5, 1fr); }
+  .steps.steps-5 { grid-template-columns: repeat(5, 1fr); }
+}
