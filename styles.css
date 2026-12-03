@@ -429,3 +429,5 @@ a.pub-thumb:hover { box-shadow: 0 8px 20px rgba(31,61,51,.15); transform: transl
   .strip-grid.strip-grid-5 { grid-template-columns: repeat(5, 1fr); }
   .steps.steps-5 { grid-template-columns: repeat(5, 1fr); }
 }
+.split > div:first-child .pull { margin-top: 1.75rem; }
+.split > div:first-child .creds { margin-top: 1.75rem; }
